@@ -1,0 +1,17 @@
+# Python virtual environment and cache files
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Local dataset and downloaded ZIP files
+/data/
+*.zip
+
+# Trained model checkpoints
+/models/
+
+# Course submission PDF with student IDs
+/Dogs_vs_Cats_Submission.pdf
